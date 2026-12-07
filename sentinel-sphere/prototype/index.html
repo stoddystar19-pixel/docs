@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentinel Sphere™ — The OM — Base Camp v0.2</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>SENTINEL SPHERE™</h1>
+  <p class="sub">THE OM — A Universe of Wonder</p>
+  <p id="status" class="status">Status: loading…</p>
+</header>
+
+<main id="om">
+  <section id="wonderful" aria-label="Wonderful">
+    <div class="sphere" id="sphere"></div>
+    <p class="om-line" id="om-line">The First Spark is present. What needs attention?</p>
+  </section>
+
+  <section id="agents" aria-label="Agents">
+    <h2>Talk to an agent</h2>
+    <div id="agent-buttons" class="agent-buttons"></div>
+  </section>
+
+  <section id="dialogue" aria-label="Dialogue">
+    <div id="log" class="log" aria-live="polite"></div>
+    <div class="controls">
+      <button id="talk" type="button">🎙 Talk</button>
+      <input id="text" type="text" placeholder="Type here…" autocomplete="off">
+      <button id="send" type="button">Send</button>
+      <button id="speak-toggle" type="button" aria-pressed="true">Voice replies: ON</button>
+    </div>
+    <p class="hint">Say or type “OM, open channel” to start. Voice uses your browser's speech tools. Nothing is recorded or sent anywhere except the local model you choose below.</p>
+  </section>
+
+  <section id="model" aria-label="Model connection">
+    <h2>Language model</h2>
+    <label>Route:
+      <select id="route">
+        <option value="dialogue">Built-in dialogue (no model — works anywhere)</option>
+        <option value="ollama">Local Ollama (localhost:11434)</option>
+      </select>
+    </label>
+    <label>Model name: <input id="model-name" type="text" value="shazza:latest"></label>
+    <button id="check-model" type="button">Check connection</button>
+    <p id="model-status" class="status">Model: not checked yet.</p>
+  </section>
+
+  <section id="approval" aria-label="Approval Centre">
+    <h2>Approval Centre</h2>
+    <p>Nothing enters without approval. Nothing leaves without permission.</p>
+    <ul id="approval-list"><li>No items waiting.</li></ul>
+  </section>
+
+  <nav id="spheres" aria-label="Spheres">
+    <button data-sphere="knowledge" type="button">Knowledge</button>
+    <button data-sphere="security" type="button">Security</button>
+    <button data-sphere="quarantine" type="button">Quarantine</button>
+    <button data-sphere="horizon" type="button">Horizon</button>
+    <button data-sphere="builder" type="button">Builder</button>
+    <button data-sphere="om" type="button">⟲ The OM</button>
+  </nav>
+  <p id="sphere-line" class="status">You are at Base Camp — The OM.</p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+SENTINEL BOOT USB — how the bootable stick gets made, and how it's used
+========================================================================
+
+THE HONEST PART FIRST
+A plain file cannot make a USB stick bootable. The stick has to be BUILT
+on a working computer using Microsoft's free tool. Shazza/Sentinels supply
+the recovery program (SENTINEL-RECOVERY.bat) that runs once the PC boots
+from the stick. Making the stick itself needs one working Windows PC,
+one time — a mate's PC, a library PC, any working Windows machine.
+
+MAKING THE STICK (on any working Windows PC, ~30-60 min, free)
+1. Get a blank USB stick, 16 GB or bigger. Everything on it gets wiped.
+2. On the working PC, go to Microsoft's official site:
+   microsoft.com/software-download — Windows 11 — "Create Windows 11
+   Installation Media" — download and run the Media Creation Tool.
+3. Choose "USB flash drive", pick the stick, let it finish.
+4. Copy SENTINEL-RECOVERY.bat onto the same stick (next to the Windows
+   files is fine).
+The stick is now a boot stick with the Sentinel recovery program on it.
+
+USING IT ON THE BROKEN PC
+1. Plug the stick into the broken PC. Turn the PC on.
+2. As it starts, tap the boot menu key (usually F12, F8, Esc or Del —
+   it flashes on screen) and choose the USB stick.
+   If no boot menu: the stick only loads if USB boot is enabled in BIOS.
+3. The Windows setup screen appears. Do NOT install Windows.
+   Choose: Repair your computer → Troubleshoot → Advanced options →
+   Command Prompt.
+4. In the black window, type the USB's drive letter, e.g.  E:  then Enter.
+   (Try D:, E:, F: — type  dir  to see which one lists SENTINEL-RECOVERY.bat)
+5. Type:  SENTINEL-RECOVERY.bat  then Enter. Let it finish.
+6. Restart the PC WITHOUT the stick. See if Windows loads.
+7. Send sentinel-recovery-report.txt (on the stick) to Shazza.
+
+PHONE ROUTE — HONEST NOTE
+A phone can't reliably write a Windows boot stick (Android USB-writing
+apps handle Linux images, not Windows recovery media, and most need root).
+The phone route that DOES work is the plain file route for a PC that still
+boots to Windows: SENTINEL-USB-FIX.bat.

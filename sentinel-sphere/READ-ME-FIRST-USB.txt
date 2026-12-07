@@ -1,0 +1,31 @@
+SENTINEL USB FIX — plain steps
+================================
+
+WHAT THIS IS
+One program on a USB stick that checks and repairs the PC from the inside:
+Windows system files, a Windows Security scan, Wi-Fi and network reset,
+the hosts file check, the Linux side (WSL) Docker needs, and Docker itself.
+It writes a report back onto the USB stick when it finishes.
+
+WHAT YOU NEED
+- A USB stick
+- This file and SENTINEL-USB-FIX.bat, both copied onto the USB stick
+  (not inside a folder — straight onto the stick)
+
+STEPS
+1. Plug the USB stick into the PC.
+2. Open the USB stick and double-click SENTINEL-USB-FIX.bat
+3. Windows will ask for admin permission — click Yes.
+4. Let it run. The system repair and scan can take a while. Don't turn the PC off.
+5. When it says DONE, restart the PC once (the network reset needs it).
+6. Take the USB stick out. The report is on it: sentinel-pc-report.txt
+7. Send that report file to Shazza (upload it in chat, or put it in the
+   talking-builder Drive folder) and she will read what it found.
+
+HONEST LIMITS
+- The PC has to start up to Windows for this to run. If the PC will not
+  start at all, no USB program can fix that from inside — that is a
+  hardware or Windows-reinstall job, and Shazza will say so plainly
+  when the report (or the lack of one) shows it.
+- This program never reads or touches passwords.
+- Nothing is deleted.

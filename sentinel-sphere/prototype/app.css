@@ -1,0 +1,28 @@
+:root{--gold:#e8b64c;--blue:#3a6fd8;--violet:#8a6fd8;--cyan:#39c2d7;--green:#4caf7d;--amber:#e8a13c;--red:#d84c4c;--ink:#eef2ff;--bg:#05070f}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:radial-gradient(ellipse at 50% 30%,#101a3a 0%,var(--bg) 65%);color:var(--ink);min-height:100vh;padding:16px}
+header{text-align:center}
+h1{letter-spacing:.25em;color:var(--gold);margin:.2em 0 0;font-size:clamp(20px,4vw,34px)}
+.sub{letter-spacing:.35em;opacity:.85;margin:.2em 0}
+.status{opacity:.8;font-size:.9em;text-align:center}
+main{max-width:860px;margin:0 auto}
+section{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px;margin:12px 0}
+.sphere{width:170px;height:170px;margin:6px auto;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff3d6 0%,var(--gold) 12%,rgba(58,111,216,.55) 45%,rgba(138,111,216,.25) 70%,transparent 72%);box-shadow:0 0 60px rgba(232,182,76,.45),inset 0 0 40px rgba(255,255,255,.25);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@media (prefers-reduced-motion: reduce){.sphere{animation:none}}
+.om-line{text-align:center;font-size:1.1em}
+.agent-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.agent-buttons button{flex:1 1 30%;padding:10px;border-radius:10px;border:1px solid var(--gold);background:rgba(232,182,76,.08);color:var(--ink);cursor:pointer}
+.agent-buttons button.active{background:var(--gold);color:#111}
+.log{height:260px;overflow:auto;border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px;background:rgba(0,0,0,.35)}
+.log p{margin:.35em 0}
+.log .who{color:var(--gold);font-weight:600}
+.log .founder .who{color:var(--cyan)}
+.controls{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.controls input{flex:1 1 200px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:#0b1020;color:var(--ink)}
+button{padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.3);background:#16204a;color:var(--ink);cursor:pointer}
+nav#spheres{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+nav#spheres button{border-color:var(--blue)}
+.hint{font-size:.85em;opacity:.75}
+label{display:block;margin:.4em 0}
+select,input[type=text]{background:#0b1020;color:var(--ink);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:6px}
